@@ -10,6 +10,22 @@
 
 
 
+
+## decorator 
+
+def my_decortor(func):
+  def wrapper():
+    print("Before function execution")
+    func()
+    print("After function execution")
+  return wrapper
+
+@my_decortor
+def greet():
+  print("Hello ")
+
+greet()
+
 ## generator 
 
 def m(x):
