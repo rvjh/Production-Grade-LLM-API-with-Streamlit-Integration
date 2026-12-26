@@ -12,6 +12,17 @@
 
 
 
+def m(x):
+  d={}
+  for i in x:
+    d[i] = x.count(i)
+  print(d)
+  for m in d:
+    if d[m]==1:
+      return m
+
+m('swiss')
+
 response = {
     "open_ai": {
         "gpt3.5": {"total_token": 30, "cost": 4},
